@@ -1114,7 +1114,7 @@
       },
       {
         id:"ocean-gradient", cat:"shaders", name:"Ocean Gradient",
-        desc:"Deep-water gradient waves rolling slowly — calm, premium, endlessly looping.",
+        desc:"Deep-water gradient waves rolling slowly — calm, polished, endlessly looping.",
         spec:"WebGL or CSS layers", preview:"ocean",
         prompt:"Create an animated ocean gradient background. Preferred: a WebGL fragment shader. Colour ramp by uv.y with a moving boundary: deep #062A3F at the bottom, #0A4D68 mid, #0E7D8A near the top, blended with smoothstep bands whose edges wobble by sin(uv.x*4.0 + u_time*0.35)*0.03 + sin(uv.x*9.0 - u_time*0.22)*0.015. Add 3 caustic layers: c = pow(abs(sin((uv.x*14.0 + fbm(uv*3.0 + u_time*0.05)*3.0) + sin(uv.y*11.0 - u_time*0.3))), 6.0) * 0.18, tinted #9BE8FF, stronger near the top. Add a soft sun glow: radial falloff around (0.72, 0.82), colour #BFF24A at 10% — keep it subtle. CSS fallback: three absolutely positioned wave layers (border-radius 50% ellipses, widths 140%, heights 60px, backgrounds rgba(255,255,255,0.08-0.16)) translating ±4% horizontally over 6s, 8s and 10s alternate ease-in-out over a linear-gradient(180deg, #062A3F, #0A4D68 55%, #0E7D8A). Either way: no hard edges, loop must be seamless, and text above it needs a 40% black overlay at the bottom third for contrast."
       },
